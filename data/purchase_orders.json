@@ -1,0 +1,20 @@
+[
+  {
+    "po_number": "PO-1001",
+    "buyer_reference": "04011000-12345-67",
+    "supplier": "Musterlieferant GmbH",
+    "items": [
+      {"description": "Office chair", "quantity": 10, "unit_price": "100.00"}
+    ],
+    "net_total": "1000.00"
+  },
+  {
+    "po_number": "PO-1002",
+    "buyer_reference": "04011000-12345-67",
+    "supplier": "Musterlieferant GmbH",
+    "items": [
+      {"description": "Office chair", "quantity": 10, "unit_price": "90.00"}
+    ],
+    "net_total": "900.00"
+  }
+]
